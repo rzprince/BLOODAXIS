@@ -1,0 +1,25 @@
+# Secrets & local environment
+.env
+.env.local
+*.env
+
+# Dependencies & build output
+node_modules/
+.next/
+out/
+dist/
+*.log
+
+# Go
+bloodaxis-server
+*.test
+
+# Databases & Docker
+bloodaxis_pgdata/
+*.db
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
