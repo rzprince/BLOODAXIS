@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="images/bloodaxis-logo.png" alt="BLOODAXIS Logo" width="520"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/bloodaxis-logo-dark.png"/>
+  <img src="images/bloodaxis-logo.png" alt="BLOODAXIS Logo" width="520"/>
+</picture>
 
 ### 🩸 Connect &nbsp;•&nbsp; Donate &nbsp;•&nbsp; Save Lives
 
