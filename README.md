@@ -1,15 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/bloodaxis-logo-dark.png"/>
-  <img src="images/bloodaxis-logo.png" alt="BLOODAXIS Logo" width="520"/>
-</picture>
+<img src="images/bloodaxis-logo.png" alt="BLOODAXIS Logo" width="520"/>
 
 ### 🩸 Connect &nbsp;•&nbsp; Donate &nbsp;•&nbsp; Save Lives
 
 **A National Blood Connectivity Platform of Bangladesh**
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,go,postgres" alt="Next.js, React, Go and PostgreSQL"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,js,go,postgres" alt="Next.js, React, JavaScript, Go and PostgreSQL"/>
 
 </div>
 
@@ -25,10 +22,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/eastern-university-logo-dark.png"/>
-  <img src="images/eastern-university-logo.png" alt="Eastern University Logo" width="240"/>
-</picture>
+<img src="images/eastern-university-logo.png" alt="Eastern University Logo" width="240"/>
 
 </div>
 
